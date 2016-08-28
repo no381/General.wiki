@@ -21,10 +21,10 @@
 <b>SQUARE ENIX BRIDGE ユーザーID</b>: Your SquareEnix User ID <br/>(you can get this from your SE Bridge profile page: http://sqex-bridge.jp/profile <br />[view example here](https://cloud.githubusercontent.com/assets/1887461/18036257/5465de00-6d2b-11e6-821b-959e63b8080e.png))<br/>
 <b> プラットフォーム</b> : Platform (usually Yahoo Game, just choose the account service for your SE Bridge account)<br/>
 <b>お問い合わせの詳細</b> : Support Details. Copy the info below.<br/>
-`申し訳ございませんが、現在、俺のKHXアカウントがアクセス出来ない元のKHUXアカウントに「アバターリンク」した。前にUXアカウントを作成すたけど、SE Bridge とリンクされてませんでした。けいたいが復元したので、そのアカウントがまだアクセス出来ないんです。解放することが出来れば、感謝しています。KHUXでユーザーIDは2863259。他の詳しくことが必要すれば、メールください。`
+`申し訳ございませんが、現在、俺のKHXアカウントがアクセス出来ない元のKHUXアカウントに「アバターリンク」した。前にUXアカウントを作成すたけど、SE Bridge とリンクされてませんでした。けいたいが復元したので、そのアカウントがまだアクセス出来ないんです。解放することが出来れば、感謝しています。KHUXでユーザーIDは[Number]。他の詳しくことが必要すれば、メールください。`
 <br/>
 <br/>
-***Translation***: My apologies, but currently my KHX account is Avatar Linked to an old KHUX account I can no longer access. Unfortunately, when I created the account I did not link it with SE Bridge. When my phone was restored, I can no longer log into it. I was hoping and would be grateful if there is any chance you could un-link it. My KHUX User ID is 2863259. If you need any additional details, please email me."
+***Translation***: My apologies, but currently my KHX account is Avatar Linked to an old KHUX account I can no longer access. Unfortunately, when I created the account I did not link it with SE Bridge. When my phone was restored, I can no longer log into it. I was hoping and would be grateful if there is any chance you could un-link it. My KHUX User ID is `[Number]`. If you need any additional details, please email me."
 11. Hit "Continue" `次へ進む`.
 12. Finally, hit "Send" `送信する` to send the email.
 
