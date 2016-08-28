@@ -1,6 +1,6 @@
 #Filing a Support Ticket from KHX
 
-1. Log from the "Game Start" `ゲームスタート` button in the "KINGDOM HEARTS x [chi]"
+1. Log from the "Game Start" `ゲームスタート` button in "KINGDOM HEARTS x [chi]"
 2. Click on the "Community" `コミュニティ` in the upper right corner of the screen.<br />
 <img src="https://cloud.githubusercontent.com/assets/1887461/18036003/eec67c20-6d26-11e6-9348-22b032908acf.png" width="500">
 3. At the bottom of the screen, click on the "Contact Us" `お問い合わせ`
