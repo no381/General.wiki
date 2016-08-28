@@ -18,7 +18,7 @@
 <img src="https://cloud.githubusercontent.com/assets/1887461/18036232/cf1a2ef4-6d2a-11e6-8116-0505e672045f.png" width="500"><br />
 <b>連絡用メールアドレス</b>: Email you'd like to be contacted at.<br/>
 <b>連絡用メールアドレス(確認)</b> Confirm the email address.<br/>
-<b>SQUARE ENIX BRIDGE ユーザーID</b>: Your SquareEnix User ID <br/>(you can get this from your SE Bridge profile page: http://sqex-bridge.jp/profile [view image here](https://cloud.githubusercontent.com/assets/1887461/18036257/5465de00-6d2b-11e6-821b-959e63b8080e.png))<br/>
+<b>SQUARE ENIX BRIDGE ユーザーID</b>: Your SquareEnix User ID <br/>(you can get this from your SE Bridge profile page: http://sqex-bridge.jp/profile <br />[view example here](https://cloud.githubusercontent.com/assets/1887461/18036257/5465de00-6d2b-11e6-821b-959e63b8080e.png))<br/>
 <b> プラットフォーム</b> : Platform (usually Yahoo Game, just choose the account service for your SE Bridge account)<br/>
 <b>お問い合わせの詳細</b> : Support Details. Copy the info below.<br/>
 `申し訳ございませんが、現在、俺のKHXアカウントがアクセス出来ない元のKHUXアカウントに「アバターリンク」した。前にUXアカウントを作成すたけど、SE Bridge とリンクされてませんでした。けいたいが復元したので、そのアカウントがまだアクセス出来ないんです。解放することが出来れば、感謝しています。KHUXでユーザーIDは2863259。他の詳しくことが必要すれば、メールください。`
