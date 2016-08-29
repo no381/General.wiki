@@ -11,7 +11,7 @@
 <img src="https://cloud.githubusercontent.com/assets/1887461/18036066/0539f49a-6d28-11e6-9dca-f001d21147fd.png" width="500">
 7. On the next page, select the following options and paste the following text.<br />
 <img src="https://cloud.githubusercontent.com/assets/1887461/18036111/c66d4cde-6d28-11e6-9b94-d0aa0e7e6025.png" width="500"><br />
-`KHXアカウントがアクセス出来ない元のKHUXアカウントにアバターリンクした。`
+`KHXアカウントがアバターリンクできない。`
 8. Hit "Continue" `次へ進む` twice. (The next page will simply say "Related Support Information could not be found, please press continue."
 9. The next page is explaining that you will need to email Support. Click `メールサポートはこちら`.
 10. Follow the instructions below:<br />
