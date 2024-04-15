@@ -7,11 +7,16 @@
     * [MMKB - Chip Gate Summary](https://megaman.fandom.com/wiki/Battle_Chip_Gate)
 
 ## Thickness
-* Battle Chip (EXE4) - 2mm
-* Progress Chip (EXE5) - 2mm
-* Beast Link Chips (EXE6) - 2.4mm
+* Advanced PET Battle Chip (EXE4) - 2mm
+* Progress PET Battle Chip (EXE5) - 2mm
+* Beast/Link PET Chips (EXE6) - 2.4mm
 
-
+## Pinout
+* EXE4/5 Chips use 11 Pins
+    * EXE 4/4.5 - Pin 10 is always On
+    * EXE 5 - Pin 10 & 11 are always On
+* EXE 6 Chips use 12 Pins
+    * Pin 2 is always on
 
 # Creation
 
