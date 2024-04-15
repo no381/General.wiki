@@ -1,5 +1,10 @@
 # Basics
 * GoodTofuFriday information on Chip Creation - https://gitlab.com/goodtofufriday/megaman-exe-chip-project/-/tree/main 
+* PET Info
+    * [Battle Chip Gate](https://www.therockmanexezone.com/wiki/BattleChip_Gate)
+    * [Progress Chip Gate](https://www.therockmanexezone.com/wiki/Progress_Chip_Gate)
+    * [Beast Link Gate](https://www.therockmanexezone.com/wiki/Beast_Link_Gate)
+    * [MMKB - Chip Gate Summary](https://megaman.fandom.com/wiki/Battle_Chip_Gate)
 
 ## Thickness
 * Battle Chip (EXE4) - 2mm
