@@ -14,6 +14,8 @@
 * BizHawk
 * GBE+
 
+## Other
+* Flipper Zero Pokemon Trading https://github.com/EstebanFuentealba/Flipper-Zero-Game-Boy-Pokemon-Trading
 
 # Applications that can emulate a Battle Chip Gate in platform
 * Battle Chip Gate Homebrew - requires second GBA to pretend to be the gate [link](https://forums.therockmanexezone.com/battle-chip-gate-homebrew-t16537.html)
