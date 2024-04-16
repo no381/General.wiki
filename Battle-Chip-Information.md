@@ -6,7 +6,10 @@
     * [Beast Link Gate](https://www.therockmanexezone.com/wiki/Beast_Link_Gate)
     * [MMKB - Chip Gate Summary](https://megaman.fandom.com/wiki/Battle_Chip_Gate)
 
-## Thickness
+## Dimensions
+* Beast Dip Chip - 47mm x 34mm
+
+### Thickness
 * Advanced PET Battle Chip (EXE4) - 2mm
 * Progress PET Battle Chip (EXE5) - 2mm
 * Beast/Link PET Chips (EXE6) - 2.4mm
