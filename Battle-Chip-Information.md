@@ -8,11 +8,11 @@
 
 | Game  | Compatible Gate | Features                                                                                                               |
 |-------|-----------------|------------------------------------------------------------------------------------------------------------------------|
-| BN4   | Advanced GATE   | * Operation Battle  (Training, Multiplayer)                                                                            |
-| BN4.5 | Advanced GATE   | * Operation Mode in Entire Game * Operation Battle (Multiplayer)                                                       |
-| BN5   | Progress GATE   | * Navi Change on Net <br> * Navi Change in Battle (1 turn) <br> * Operation Battle <br> (BattleChallenge, Multiplayer) |
-| BN6   | Beast GATE      | * Chip Slot-In & Unlim. BeastOut<br> * Navi Link System                                                                |
+| MMBN4   | Advanced GATE   | * Operation Battle  (Training, Multiplayer)                                                                            |
 | MMZ3  | Advanced GATE   | Unlock Minigames                                                                                                       |
+| MMBN4.5 | Advanced GATE   | * Operation Mode in Entire Game * Operation Battle (Multiplayer)                                                       |
+| MMBN5   | Progress GATE   | * Navi Change on Net <br> * Navi Change in Battle (1 turn) <br> * Operation Battle <br> (BattleChallenge, Multiplayer) |
+| MMBN6   | Beast GATE      | * Chip Slot-In & Unlim. BeastOut<br> * Navi Link System                                                                |
 
 ## Dimensions
 * Beast Dip Chip - 47mm x 34mm
