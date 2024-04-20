@@ -35,9 +35,8 @@
 # Battle Chip Gate
 Reference: https://shonumi.github.io/articles/art16.html
 
-Battle Chip Gate Protocols below taken from Edge of Emulation
+Battle Chip Gate Protocols below taken from Edge of Emulation, all credit to them
 https://shonumi.github.io/dandocs.html#bcg 
-
 
 * BattleChip Gate (Advanced) - 0xFFC6
 * Progress Gate - 0xFFC7
@@ -88,5 +87,5 @@ Repeating 9 transfers
 
 ^ - The two seeds increment and decrement respectively on each transfer, and together add up to 255. It appears all compatible game software simply ignore this data.
 
-
-
+# Example
+GoodTofuFriday's Arduino Gate https://twitter.com/GoodTofuFriday/status/1638906303866175493
