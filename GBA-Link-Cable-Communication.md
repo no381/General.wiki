@@ -41,10 +41,9 @@ https://shonumi.github.io/dandocs.html#bcg
 
 * BattleChip Gate (Advanced) - 0xFFC6
 * Progress Gate - 0xFFC7
-* Beast Gates
-    * Unknown - 0xFFC4
-    * Falzar - 
-    * Gregar - 
+* Beast Gates - 0xFFC4 
+
+Note: Gate IDs do not change based on shell type (Netto gate, Gregar/Falzar gates, different Advanced gates)
 
 ### Gate Startup
 
@@ -64,13 +63,13 @@ e.g.
 0xA---
 0x0000
 ```
-| Game | Value |
-| ---- | ------ |
-| MMBN4 | ? |
-| MMZ3 | 0xA380 |
+| Game    | Value  |
+| ------- | ------ |
+| MMBN4   | 0xA3D0 |
+| MMZ3    | 0xA380 |
 | MMBN4.5 | 0xA3D0 |
-| MMBN5 | ? |
-| MMBN6 | 0xA6C0 |
+| MMBN5   | 0xA6C0 |
+| MMBN6   | 0xA6C0 |
 
 ### Gate Send Information Phase
 Repeating 9 transfers
@@ -88,3 +87,6 @@ Repeating 9 transfers
 | 9 | 0x0000 |   |
 
 ^ - The two seeds increment and decrement respectively on each transfer, and together add up to 255. It appears all compatible game software simply ignore this data.
+
+
+
