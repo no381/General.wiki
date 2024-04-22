@@ -35,6 +35,7 @@
 * Muriatic Acid and Hydrogen Peroxide - https://www.instructables.com/Etching-PCB-With-HCL-and-Hydrogen-Peroxide/
 * Vinegar and Hydrogen Peroxide - https://www.youtube.com/watch?v=AM6GDqvXAI4
 * Presensitized PCB - https://www.youtube.com/watch?v=7wAer7a3tU4
+* Panelizing PCBs - https://www.youtube.com/watch?v=OwbWVQkONH4
 
 
 ## Service Creation
