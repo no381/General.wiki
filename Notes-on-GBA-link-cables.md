@@ -1,3 +1,11 @@
+# UART
+* GBA UART Demo https://github.com/stuij/gba-serial-adventures 
+* Arduino UART https://docs.arduino.cc/tutorials/nano-every/run-4-uart/
+* GBA RasPi - https://github.com/petervanderwalt/GBA-RaspZero?tab=readme-ov-file
+* GBA link cable breakout - https://www.tindie.com/products/vaguilar/gameboy-coloradvancesp-link-cable-breakout-board/
+* GBA Link Connection Library - https://github.com/copyrat90/gba-pico-gamepad/tree/master/gba-link-connection
+* GBA Communication Ports info - https://github.com/afska/gba-link-connection/blob/master/docs/gbatek.md
+
 # Devices that Support using a GBA Link Cable
 * Analogue Pocket
 * Actual GBA Hardware
